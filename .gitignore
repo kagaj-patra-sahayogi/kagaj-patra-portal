@@ -1,0 +1,11 @@
+# Ignore heavy dependency folders
+client/node_modules/
+server/node_modules/
+
+# Ignore sensitive environment files (passwords)
+server/.env
+client/.env.local
+
+# Ignore operating system junk files
+.DS_Store
+Thumbs.db
